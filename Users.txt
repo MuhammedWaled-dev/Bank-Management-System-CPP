@@ -1,0 +1,4 @@
+Admin#//#1234#//#-1
+BankManager#//#8888#//#127
+StandardUser#//#4444#//#1
+Cashier#//#5555#//#32
